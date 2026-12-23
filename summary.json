@@ -1,0 +1,472 @@
+{
+  "rows": 16719,
+  "cols": 16,
+  "columns": [
+    "Name",
+    "Platform",
+    "Year_of_Release",
+    "Genre",
+    "Publisher",
+    "NA_Sales",
+    "EU_Sales",
+    "JP_Sales",
+    "Other_Sales",
+    "Global_Sales",
+    "Critic_Score",
+    "Critic_Count",
+    "User_Score",
+    "User_Count",
+    "Developer",
+    "Rating"
+  ],
+  "stats": {
+    "Metascore": {
+      "n": 8137,
+      "mean": 68.96767850559173,
+      "median": 71.0,
+      "sd": 13.938164552843212,
+      "q1": 60.0,
+      "q3": 79.0,
+      "iqr": 19.0,
+      "min": 13.0,
+      "max": 98.0,
+      "skew": -0.6136462286413598,
+      "outliers": 83,
+      "outlier_pct": 1.0200319528081603,
+      "lo": 31.5,
+      "hi": 107.5
+    },
+    "User Score (0\u2013100)": {
+      "n": 7590,
+      "mean": 71.25046113306983,
+      "median": 75.0,
+      "sd": 15.00006093625798,
+      "q1": 64.0,
+      "q3": 82.0,
+      "iqr": 18.0,
+      "min": 0.0,
+      "max": 97.0,
+      "skew": -1.2546147443760054,
+      "outliers": 286,
+      "outlier_pct": 3.7681159420289854,
+      "lo": 37.0,
+      "hi": 109.0
+    },
+    "score_gap (Meta\u2212User)": {
+      "n": 7017,
+      "mean": -1.5744620208066125,
+      "median": -2.0,
+      "sd": 12.96057604040226,
+      "q1": -9.0,
+      "q3": 5.0,
+      "iqr": 14.0,
+      "min": -62.0,
+      "max": 66.0,
+      "skew": 0.3540173051764219,
+      "outliers": 283,
+      "outlier_pct": 4.033062562348582,
+      "lo": -30.0,
+      "hi": 26.0
+    },
+    "abs_score_gap": {
+      "n": 7017,
+      "mean": 9.85549380076956,
+      "median": 8.0,
+      "sd": 8.562196741701968,
+      "q1": 3.0,
+      "q3": 14.0,
+      "iqr": 11.0,
+      "min": 0.0,
+      "max": 66.0,
+      "skew": 1.4435561205834853,
+      "outliers": 216,
+      "outlier_pct": 3.07823856348867,
+      "lo": -13.5,
+      "hi": 30.5
+    },
+    "Critic_Count": {
+      "n": 8137,
+      "mean": 26.360820941378886,
+      "median": 21.0,
+      "sd": 18.980494534582068,
+      "q1": 12.0,
+      "q3": 36.0,
+      "iqr": 24.0,
+      "min": 3.0,
+      "max": 113.0,
+      "skew": 1.1551248654465518,
+      "outliers": 251,
+      "outlier_pct": 3.0846749416246775,
+      "lo": -24.0,
+      "hi": 72.0
+    },
+    "User_Count": {
+      "n": 7590,
+      "mean": 162.22990777338603,
+      "median": 24.0,
+      "sd": 561.2823262473771,
+      "q1": 10.0,
+      "q3": 81.0,
+      "iqr": 71.0,
+      "min": 4.0,
+      "max": 10665.0,
+      "skew": 9.033248924876528,
+      "outliers": 1080,
+      "outlier_pct": 14.229249011857707,
+      "lo": -96.5,
+      "hi": 187.5
+    },
+    "Global_Sales (m)": {
+      "n": 16719,
+      "mean": 0.5335426759973684,
+      "median": 0.17,
+      "sd": 1.547935124717767,
+      "q1": 0.06,
+      "q3": 0.47,
+      "iqr": 0.41,
+      "min": 0.01,
+      "max": 82.53,
+      "skew": 17.377989722323182,
+      "outliers": 1892,
+      "outlier_pct": 11.31646629583109,
+      "lo": -0.5549999999999999,
+      "hi": 1.085
+    },
+    "NA_Sales (m)": {
+      "n": 16719,
+      "mean": 0.26333034272384714,
+      "median": 0.08,
+      "sd": 0.8135138347516192,
+      "q1": 0.0,
+      "q3": 0.24,
+      "iqr": 0.24,
+      "min": 0.0,
+      "max": 41.36,
+      "skew": 18.77379031272633,
+      "outliers": 1687,
+      "outlier_pct": 10.090316406483641,
+      "lo": -0.36,
+      "hi": 0.6
+    },
+    "EU_Sales (m)": {
+      "n": 16719,
+      "mean": 0.14502482205873557,
+      "median": 0.02,
+      "sd": 0.5032832960942158,
+      "q1": 0.0,
+      "q3": 0.11,
+      "iqr": 0.11,
+      "min": 0.0,
+      "max": 28.96,
+      "skew": 18.85293905608081,
+      "outliers": 2061,
+      "outlier_pct": 12.327292302171182,
+      "lo": -0.165,
+      "hi": 0.275
+    },
+    "JP_Sales (m)": {
+      "n": 16719,
+      "mean": 0.07760212931395419,
+      "median": 0.0,
+      "sd": 0.3088180805146379,
+      "q1": 0.0,
+      "q3": 0.04,
+      "iqr": 0.04,
+      "min": 0.0,
+      "max": 10.22,
+      "skew": 11.208769128232701,
+      "outliers": 2434,
+      "outlier_pct": 14.558286978886297,
+      "lo": -0.06,
+      "hi": 0.1
+    },
+    "Other_Sales (m)": {
+      "n": 16719,
+      "mean": 0.04733177821640051,
+      "median": 0.01,
+      "sd": 0.18670989698947893,
+      "q1": 0.0,
+      "q3": 0.03,
+      "iqr": 0.03,
+      "min": 0.0,
+      "max": 10.57,
+      "skew": 24.586282622292313,
+      "outliers": 2243,
+      "outlier_pct": 13.415874155152821,
+      "lo": -0.045,
+      "hi": 0.075
+    },
+    "Year": {
+      "n": 16450,
+      "mean": 2006.4873556231003,
+      "median": 2007.0,
+      "sd": 5.878994768348322,
+      "q1": 2003.0,
+      "q3": 2010.0,
+      "iqr": 7.0,
+      "min": 1980.0,
+      "max": 2020.0,
+      "skew": -0.9731508298532475,
+      "outliers": 305,
+      "outlier_pct": 1.8541033434650456,
+      "lo": 1992.5,
+      "hi": 2020.5
+    }
+  },
+  "missing": [
+    {
+      "column": "Name",
+      "missing": 2,
+      "pct": 0.011962437944853162,
+      "blank": 2,
+      "tbd": 0,
+      "na": 0,
+      "unique": 11562
+    },
+    {
+      "column": "Platform",
+      "missing": 0,
+      "pct": 0.0,
+      "blank": 0,
+      "tbd": 0,
+      "na": 0,
+      "unique": 31
+    },
+    {
+      "column": "Year_of_Release",
+      "missing": 269,
+      "pct": 1.60894790358275,
+      "blank": 0,
+      "tbd": 0,
+      "na": 269,
+      "unique": 39
+    },
+    {
+      "column": "Genre",
+      "missing": 2,
+      "pct": 0.011962437944853162,
+      "blank": 2,
+      "tbd": 0,
+      "na": 0,
+      "unique": 12
+    },
+    {
+      "column": "Publisher",
+      "missing": 54,
+      "pct": 0.32298582451103536,
+      "blank": 0,
+      "tbd": 0,
+      "na": 54,
+      "unique": 580
+    },
+    {
+      "column": "NA_Sales",
+      "missing": 0,
+      "pct": 0.0,
+      "blank": 0,
+      "tbd": 0,
+      "na": 0,
+      "unique": 402
+    },
+    {
+      "column": "EU_Sales",
+      "missing": 0,
+      "pct": 0.0,
+      "blank": 0,
+      "tbd": 0,
+      "na": 0,
+      "unique": 307
+    },
+    {
+      "column": "JP_Sales",
+      "missing": 0,
+      "pct": 0.0,
+      "blank": 0,
+      "tbd": 0,
+      "na": 0,
+      "unique": 244
+    },
+    {
+      "column": "Other_Sales",
+      "missing": 0,
+      "pct": 0.0,
+      "blank": 0,
+      "tbd": 0,
+      "na": 0,
+      "unique": 155
+    },
+    {
+      "column": "Global_Sales",
+      "missing": 0,
+      "pct": 0.0,
+      "blank": 0,
+      "tbd": 0,
+      "na": 0,
+      "unique": 629
+    },
+    {
+      "column": "Critic_Score",
+      "missing": 8582,
+      "pct": 51.33082122136492,
+      "blank": 8582,
+      "tbd": 0,
+      "na": 0,
+      "unique": 82
+    },
+    {
+      "column": "Critic_Count",
+      "missing": 8582,
+      "pct": 51.33082122136492,
+      "blank": 8582,
+      "tbd": 0,
+      "na": 0,
+      "unique": 106
+    },
+    {
+      "column": "User_Score",
+      "missing": 9129,
+      "pct": 54.60254799928226,
+      "blank": 6704,
+      "tbd": 2425,
+      "na": 0,
+      "unique": 95
+    },
+    {
+      "column": "User_Count",
+      "missing": 9129,
+      "pct": 54.60254799928226,
+      "blank": 9129,
+      "tbd": 0,
+      "na": 0,
+      "unique": 888
+    },
+    {
+      "column": "Developer",
+      "missing": 6623,
+      "pct": 39.61361325438124,
+      "blank": 6623,
+      "tbd": 0,
+      "na": 0,
+      "unique": 1696
+    },
+    {
+      "column": "Rating",
+      "missing": 6769,
+      "pct": 40.486871224355525,
+      "blank": 6769,
+      "tbd": 0,
+      "na": 0,
+      "unique": 8
+    }
+  ],
+  "duplicates": {
+    "exact": 0,
+    "title_platform_groups": 4,
+    "title_platform_rows": 8,
+    "unique_titles": 11561,
+    "multi_row_titles": 2807,
+    "multi_platform_titles": 2807,
+    "max_platforms": 10,
+    "blank_name": 2,
+    "case": {
+      "Name": {
+        "leading_trailing": 29,
+        "case_variant_keys": 0
+      },
+      "Platform": {
+        "leading_trailing": 0,
+        "case_variant_keys": 0
+      },
+      "Genre": {
+        "leading_trailing": 0,
+        "case_variant_keys": 0
+      },
+      "Publisher": {
+        "leading_trailing": 2,
+        "case_variant_keys": 0
+      },
+      "Developer": {
+        "leading_trailing": 0,
+        "case_variant_keys": 0
+      },
+      "Rating": {
+        "leading_trailing": 0,
+        "case_variant_keys": 0
+      }
+    },
+    "year_flags": {
+      "ok": 16446,
+      "missing": 269,
+      "out_of_range": 4
+    }
+  },
+  "concentration": {
+    "publishers": 579,
+    "top5_share": 30.6547619047619,
+    "top10_share": 49.89674441205053,
+    "top20_share": 65.49441205053448,
+    "hhi": 308.1497245573226
+  },
+  "spikes": {
+    "meta_mode": 70,
+    "meta_multiple5_share": 20.15484822416124,
+    "user_integer_share": 11.63372859025033,
+    "user_mode": 7.8
+  },
+  "hist_meta": [
+    0,
+    0,
+    1,
+    7,
+    13,
+    41,
+    68,
+    154,
+    196,
+    322,
+    448,
+    663,
+    838,
+    1011,
+    1200,
+    1163,
+    1052,
+    627,
+    284,
+    49
+  ],
+  "hist_user": [
+    5,
+    8,
+    14,
+    22,
+    39,
+    57,
+    95,
+    106,
+    158,
+    184,
+    307,
+    395,
+    569,
+    741,
+    1018,
+    1284,
+    1293,
+    991,
+    295,
+    9
+  ],
+  "score_availability": {
+    "both": 7017,
+    "meta_only": 1120,
+    "user_only": 573,
+    "neither": 8009
+  },
+  "high_user": {
+    "n": 304,
+    "low_volume_lt20": 98,
+    "high_volume_500": 38
+  },
+  "audit_note": "Raw User_Score preserved in source CSV; tbd/blank/N/A -> NaN before x10 normalization. score_gap = metascore - user_score_100."
+}
